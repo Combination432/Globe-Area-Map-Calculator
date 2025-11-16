@@ -1,0 +1,25 @@
+{
+  "name": "globe-area-map-calculator",
+  "version": "1.0.0",
+  "description": "Interactive 3D globe with drawing tools to calculate surface areas",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "dev": "npx http-server -p 8080 -o"
+  },
+  "keywords": [
+    "globe",
+    "map",
+    "area-calculator",
+    "3d",
+    "geography"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.159.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

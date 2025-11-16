@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globe Area Map Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <div id="header">
+            <h1>Globe Area Map Calculator</h1>
+            <p>Draw shapes on the globe and calculate their surface area</p>
+        </div>
+
+        <div id="controls">
+            <div class="control-group">
+                <h3>Drawing Tools</h3>
+                <button id="btn-polygon" class="tool-btn active" title="Draw freehand polygon">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <polygon points="12,2 22,20 2,20" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    Polygon
+                </button>
+                <button id="btn-circle" class="tool-btn" title="Draw resizable circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    Circle
+                </button>
+                <button id="btn-square" class="tool-btn" title="Draw resizable square">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    Square
+                </button>
+            </div>
+
+            <div class="control-group">
+                <h3>Actions</h3>
+                <button id="btn-clear" class="action-btn">Clear All</button>
+                <button id="btn-delete-last" class="action-btn">Delete Last</button>
+            </div>
+
+            <div class="control-group">
+                <h3>View</h3>
+                <label>
+                    <input type="checkbox" id="chk-show-grid" checked>
+                    Show Grid
+                </label>
+                <label>
+                    <input type="checkbox" id="chk-auto-rotate">
+                    Auto Rotate
+                </label>
+            </div>
+
+            <div id="info-panel">
+                <h3>Shape Information</h3>
+                <div id="shape-list"></div>
+            </div>
+        </div>
+
+        <div id="canvas-container">
+            <canvas id="globe-canvas"></canvas>
+            <div id="instructions">
+                <p><strong>Polygon:</strong> Click to add points, double-click to finish</p>
+                <p><strong>Circle/Square:</strong> Click center, drag to resize, release to finish</p>
+                <p><strong>Rotate Globe:</strong> Click and drag</p>
+                <p><strong>Zoom:</strong> Mouse wheel</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
